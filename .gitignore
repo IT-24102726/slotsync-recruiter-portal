@@ -1,0 +1,28 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+target/
+/backend/target/
+/frontend/node_modules/
+/frontend/dist/
+
+# Backend Runtime Persistence & Uploads
+/backend/data/
+backend/data/
+/backend/uploads/
+backend/uploads/
+*.mv.db
+*.trace.db
+*.log
+
+# Environment Files
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
