@@ -141,9 +141,11 @@ dist/assets/index-BSaXnSCR.js   188.89 kB │ gzip: 56.86 kB
 
 ---
 
-## 4. UI Screenshot Placeholders
+## 4. UI Screenshot Evidence
 
-Place captured screenshots in [`test-evidence/screenshots/`](screenshots/README.md):
+- **Captured Visual Evidence PDF:** [`SCREENSHOT_EVIDENCE.pdf`](SCREENSHOT_EVIDENCE.pdf) (Dashboard empty state, Case 1 `201 Created`, Case 2 `409 Conflict` with suggested slots & toast, Case 3 Back-to-Back `201 Created`, Case 4 Invalid time range validation, Swagger UI, and H2 Console)
+
+Reference checklist ([`test-evidence/screenshots/`](screenshots/README.md)):
 
 | Test Case / View | Expected Evidence | Placeholder File |
 | :--- | :--- | :--- |
